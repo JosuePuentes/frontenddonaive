@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-30T18:10:44.832Z",
+  "updatedAt": "2026-12-09T16:57:44.075Z",
   "contact": {
     "address": "Circunvalación Nro.1 Oficinas Plataforma Comunicacional General en Jefe Alamidien Moreno Acosta, Municipio San Francisco, estado Zulia",
     "phone": "0261-7659991 y 92",
@@ -29,6 +29,20 @@
     "panelWidth": "standard"
   },
   "news": [
+    {
+      "id": "noticia-mxgde7dw-0",
+      "title": "Polisur aprehendió en Ma' Vieja a un sujeto solicitado por delitos de extorsión",
+      "summary": "",
+      "body": "(San Francisco, 05/11/2026) -. En el marco de los operativos de seguridad ciudadana y patrullaje preventivo, instruidos por el Director General del Instituto Autónomo Policía del Municipio San Francisco (Polisur), Primer Comisario Lisímaco Alberto Quintanillo López, funcionarios adscritos a la Unidad de Patrullaje Especial Canino, lograron la aprehensión de un ciudadano que presentaba solicitud judicial por los delitos de extorsión en grado de complicidad y agavillamiento en el municipio La Cañada de Urdaneta.\n\nEl procedimiento se llevó a cabo en el barrio Ma' Vieja de la parroquia San Francisco, cuando la comisión policial realizaba recorridos preventivos por el área de responsabilidad y avistó a José Linares, de 19 años de edad, residenciado en el Sector las Carmelias del municipio La Cañada de Urdaneta, quien adoptó una actitud evasiva ante la presencia de los uniformados. Tras darle la voz de alto, el ciudadano intentó huir pero fue restringido a pocos metros del lugar.\n\nTras su actitud sospechosa y violenta encontrá de los funcionarios, se procedió a la verificación de sus datos a través del Sistema de Investigación e Información Policial (SIIPOL), determinando que presentaba solicitud activa emanada por el Ministerio Público por múltiples delitos.\n\nTras confirmar el estatus judicial, los uniformados procedieron a su detención preventiva y traslado hacia el centro de salud más cercano para su valoración médica y posteriormente al Centro Preventivo de Resguardo y Garantías del Aprehendido, donde quedó a la orden del Ministerio Público para el debido proceso legal y la continuación de las actuaciones judiciales.\n\nNota de Prensa",
+      "imageUrl": "/polisur/extras/nmxgdfhozdlo.jpg",
+      "imageUrls": [
+        "/polisur/extras/nmxgdfhozdlo.jpg",
+        "/polisur/extras/nmxgdft2qgkr.jpg",
+        "/polisur/extras/nmxgdfv9fvfx.jpg"
+      ],
+      "publishedAt": "2026-12-05T20:56:00.000Z",
+      "published": false
+    },
     {
       "id": "noticia-mvv9yqac-0",
       "title": "Polisur participó en la Semana de la Educación Inicial en U.E.E. 19 de Abril",
