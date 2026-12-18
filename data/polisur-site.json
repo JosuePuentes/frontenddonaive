@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:59:40.286Z",
+  "updatedAt": "2026-12-18T20:13:00.882Z",
   "contact": {
     "address": "Circunvalación Nro.1 Oficinas Plataforma Comunicacional General en Jefe Alamidien Moreno Acosta, Municipio San Francisco, estado Zulia",
     "phone": "0261-7659991 y 92",
@@ -29,6 +29,26 @@
     "panelWidth": "standard"
   },
   "news": [
+    {
+      "id": "noticia-mxtf9ytd-0",
+      "title": "Polisur resguarda el Maratón Bicolor 10K realizado en el municipio San Francisco",
+      "summary": "",
+      "body": "(San Francisco, 13/12/2026)-. Con el objetivo de garantizar la integridad física de los atletas, organizadores y espectadores, funcionarios del Instituto Autónomo Policía del Municipio San Francisco (Polisur) desplegaron un dispositivo especial de seguridad y control vial durante la tercera edición de la Carrera Bicolor 10K, celebrada este domingo 13 de diciembre en la localidad sureña.\n\nA esta actividad se sumaron los distintos organismos de seguridad ciudadana como el Cuerpo de Policía Nacional Bolivariana (CPNB), el Cuerpo de Policía Bolivariana del Estado Zulia (CPBEZ), el Cuerpo de Bomberos de San Francisco (Bomberos del Sur), Protección Civil y la Dirección de Prevención y Seguridad Ciudadana de la municipalidad.\n\nDesde tempranas horas de la mañana, las unidades motorizadas, patrullas y oficiales de tránsito mantuvieron presencia activa a lo largo de la ruta establecida, partiendo desde la Avenida 5 San Francisco, transitando por la calle 158 de la Urbanización San Francisco, avenida 40, el bulevar de La Coromoto, la Avenida 48 y el sector Kilómetro 4, para asegurar el cierre preventivo de las vías y el libre desenvolvimiento de los corredores.\n\nLa jornada deportiva, organizada en el marco del 52.º aniversario de Ferretería Bicolor y con fines benéficos a favor de instituciones sociales y deportivas de la región, transcurrió en total normalidad y sin incidencias que lamentar, reafirmando el compromiso de Polisur y los diferentes de Seguridad con el acompañamiento preventivo en actividades recreativas y comunitarias del municipio.\n\nNota de Prensa",
+      "imageUrl": "/polisur/extras/nmxtfchbmzl0.jpg",
+      "imageUrls": [
+        "/polisur/extras/nmxtfchbmzl0.jpg",
+        "/polisur/extras/nmxtfd9qbfkd.jpg",
+        "/polisur/extras/nmxtfdbhukov.jpg",
+        "/polisur/extras/nmxtfdd4cexy.jpg",
+        "/polisur/extras/nmxtfdekaw2q.jpg",
+        "/polisur/extras/nmxtfdfv496u.jpg",
+        "/polisur/extras/nmxtfdgxv5ka.jpg",
+        "/polisur/extras/nmxtfdihfq4k.jpg",
+        "/polisur/extras/nmxtfdk0wvfn.jpg"
+      ],
+      "publishedAt": "2026-12-14T00:10:00.000Z",
+      "published": true
+    },
     {
       "id": "noticia-mxteu6nv-0",
       "title": "Detenido sujeto en flagrancia con material estratégico de CANTV y armas blancas en la parroquia Domitila Flores",
