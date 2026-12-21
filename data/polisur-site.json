@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:29:38.706Z",
+  "updatedAt": "2026-12-21T01:35:53.714Z",
   "contact": {
     "address": "Circunvalación Nro.1 Oficinas Plataforma Comunicacional General en Jefe Alamidien Moreno Acosta, Municipio San Francisco, estado Zulia",
     "phone": "0261-7659991 y 92",
@@ -29,6 +29,24 @@
     "panelWidth": "standard"
   },
   "news": [
+    {
+      "id": "noticia-mxwlp17k-0",
+      "title": "Polisur y Frente Preventivo fortalecen la convivencia ciudadana mediante jornada integral en la Fundación Negra Hipólita",
+      "summary": "",
+      "body": "(San Francisco, 17/12/2026).- Con el firme propósito de consolidar las políticas de proximidad comunitaria y prevención integral, funcionarios del Instituto Autónomo Policía del Municipio San Francisco (Polisur), a través de sus Cuadrantes de Paz, llevaron a cabo una exitosa Jornada de Prevención junto al Frente Preventivo en las instalaciones de la Fundación Negra Hipólita, ubicada en la calle 148, vía Palito Blanco, parroquia Marcial Hernández.\n\nEl despliegue interinstitucional contó con el acompañamiento de destacadas autoridades regionales y municipales, representante de la Superintendencia Nacional Antidrogas (SNA), la articuladora del Frente Preventivo, el director del Movimiento por la Paz y la Vida en el estado Zulia, defensora delegada del Instituto Nacional de la Mujer (Inamujer) y el coordinador municipal del VEN 911; quienes junto al equipo preventivo y los efectivos policiales consolidaron un abordaje cercano y humanista.\n\nDurante el desarrollo de la actividad, los funcionarios de Polisur y los representantes de los distintos organismos compartieron de manera amena con los asistentes a través de dinámicas lúdicas, destacando partidas de dominó y ajedrez. Estos espacios recreativos sirvieron como plataforma para fomentar el intercambio de ideas y el diálogo reflexivo, enfatizando como ejes centrales la defensa de la vida, el fortalecimiento de la paz y la promoción de la sana convivencia ciudadana.\nLa jornada transcurrió en un ambiente de total receptividad, integración y armonía, culminando sin novedad alguna y reafirmando el compromiso de los Cuadrantes de Paz de Polisur y el Frente Preventivo con el bienestar social y el cumplimiento cabal de los lineamientos de seguridad preventiva en el municipio San Francisco.\n\nNota de Prensa",
+      "imageUrl": "/polisur/extras/nmxwlsb1lk7f.jpg",
+      "imageUrls": [
+        "/polisur/extras/nmxwlsb1lk7f.jpg",
+        "/polisur/extras/nmxwlt5evmfm.jpg",
+        "/polisur/extras/nmxwlt6ks58t.jpg",
+        "/polisur/extras/nmxwlt7mv04c.jpg",
+        "/polisur/extras/nmxwlt8mk0vp.jpg",
+        "/polisur/extras/nmxwlt9mjvuf.jpg",
+        "/polisur/extras/nmxwltat2c78.jpg"
+      ],
+      "publishedAt": "2026-12-17T09:33:00.000Z",
+      "published": true
+    },
     {
       "id": "noticia-mxwl03dk-0",
       "title": "Polisur fortalece la prevención de la violencia de género con abordaje informativo en Sierra Maestra",
@@ -780,23 +798,6 @@
         "/polisur/extras/nmueuxol5a0m.jpg"
       ],
       "publishedAt": "2026-09-21T05:31:00.000Z",
-      "published": true
-    },
-    {
-      "id": "noticia-muesupf8-0",
-      "title": "Polisur lanza la campaña de concienciación \"Conductor Designado\" para promover la seguridad vial en San Francisco",
-      "summary": "",
-      "body": "(San Francisco, 22/09/2026). - Con el firme propósito de salvaguardar la vida de propios y visitantes, el Instituto Autónomo Policía del Municipio San Francisco (Polisur) dio inicio formal a la campaña preventiva e institucional \"Conductor Designado\".\n\nEl despliegue de seguridad y educación vial, que se lleva a cabo cumpliendo instrucciones precisas del alcalde Héctor Soto y del Director General de Polisur, Primer comisario Lisímaco Alberto Quintanillo López, está a cargo de los oficiales adscritos a la Dirección de Servicio de Vigilancia Vial y Tránsito Terrestre.\n\nEducación y prevención como prioridad\n\nEl punto de partida para el inicio de esta iniciativa fue la transitada calle 171, Boulevard Virgen de Coromoto, una de las zonas comerciales y de esparcimiento más concurridas de la jurisdicción.\n\nEl Director de Tránsito Terrestre de Polisur, Comisario Harrison Andrade, destacó que el enfoque principal de este operativo no es meramente punitivo o de vigilancia tradicional, sino profundamente educativo y preventivo.\n\n\"La meta es concienciar de manera directa a los ciudadanos que decidan ingerir bebidas alcohólicas sobre el peligro inminente de mezclar el alcohol con el volante, instándoles a designar siempre a un conductor responsable que garantice un retorno seguro a casa\", resaltó el Comisario Andrade.\n\nUn llamado a la conciencia ciudadana\n\nDesde Polisur se enfatizó que la reducción de los incidentes de tránsito en el municipio depende directamente de la corresponsabilidad y el civismo de la ciudadanía. Con la implementación constante de estas acciones preventivas, que se replicarán en los sitios estratégicos de las siete parroquias de la localidad, el organismo policial busca que los índices de accidentes viales continúen disminuyendo de forma sostenida en toda la localidad.\n\n\"Por ti, por los tuyos y por quienes transitan contigo, no salgas sin tu CONDUCTOR DESIGNADO.\" — Es el lema principal con el que los funcionarios invierten esfuerzos en cada punto de control para generar un cambio positivo en la cultura vial del municipio San Francisco.\n\nNota de Prensa",
-      "imageUrl": "/polisur/extras/nmuesx3f3b50.jpg",
-      "imageUrls": [
-        "/polisur/extras/nmuesx3f3b50.jpg",
-        "/polisur/extras/nmuesx4x33w8.jpg",
-        "/polisur/extras/nmuesx67ld9f.jpg",
-        "/polisur/extras/nmuesx7cviot.jpg",
-        "/polisur/extras/nmuesx8h6tre.jpg",
-        "/polisur/extras/nmuesx9eno1l.jpg"
-      ],
-      "publishedAt": "2026-09-22T04:34:00.000Z",
       "published": true
     }
   ],
