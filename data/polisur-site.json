@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:19:11.469Z",
+  "updatedAt": "2026-12-21T02:34:42.233Z",
   "contact": {
     "address": "Circunvalación Nro.1 Oficinas Plataforma Comunicacional General en Jefe Alamidien Moreno Acosta, Municipio San Francisco, estado Zulia",
     "phone": "0261-7659991 y 92",
@@ -29,6 +29,34 @@
     "panelWidth": "standard"
   },
   "news": [
+    {
+      "id": "noticia-mxwnpe44-0",
+      "title": "Aprehenden a sujeto solicitado por la justicia en la parroquia Domitila Flores",
+      "summary": "",
+      "body": "(San Francisco, 20/12/2026).- Oficiales del Instituto Autónomo Policía del Municipio San Francisco (Polisur) adscritos al Servicio de Vigilancia y Patrullaje Motorizado, aprehendieron a un ciudadano que presentaba una solicitud vigente ante la justicia venezolana por el delito de hurto, durante un procedimiento ejecutado en el sector El Silencio, parroquia Domitila Flores, Avenida 50, calle 163.\n\n​La captura se materializó en el marco de los despliegues de patrullaje preventivo y verificación ciudadana que mantiene el cuerpo policial en la jurisdicción siguiendo las instrucciones del Director General, Primer Comisario Lisímaco Alberto Quintanillo López. Según el reporte oficial, los uniformados realizaban recorridos de rutina por la mencionada comunidad cuando avistaron al individuo, quien asumió una actitud evasiva y sospechosa al notar la presencia de la comisión policial.\n\n​Siguiendo los protocolos de actuación, los funcionarios procedieron a darle la voz de alto para realizarle la inspección corporal de rigor y solicitarle su documento de identidad. Al ingresar sus datos en el Sistema de Investigación e Información Policial (Siipol), el sistema arrojó que el Ciudadano Jhonatan Junior Martinez Galúe, de 20 años de edad, poseía una orden de aprehensión activa en su contra emanada por un tribunal de control por el delito de hurto.\n\n​Ante la confirmación del requerimiento judicial, el sujeto fue detenido de inmediato y trasladado al Centro Preventivo de Resguardo y Garantías del Aprehendido de Polisur, donde quedó a la orden del Ministerio Público para continuar con las actuaciones legales correspondientes.\n\nNota de Prensa",
+      "imageUrl": "/polisur/extras/nmxwnwwt5xls.jpg",
+      "imageUrls": [
+        "/polisur/extras/nmxwnwwt5xls.jpg"
+      ],
+      "publishedAt": "2026-12-20T10:29:00.000Z",
+      "published": true
+    },
+    {
+      "id": "noticia-mxwng37y-0",
+      "title": "Polisur fortalece la respuesta ciudadana con auditoría tecnológica a los Cuadrantes de Paz",
+      "summary": "",
+      "body": "(San Francisco, 21/12/2026).- Con el objetivo de optimizar los mecanismos de respuesta inmediata y garantizar la operatividad tecnológica en materia de seguridad ciudadana, el Instituto Autónomo Policía del Municipio San Francisco (Polisur), llevó a cabo una jornada de auditoría a los equipos telefónicos asignados a la Gran Misión Cuadrantes de Paz. La actividad se desarrolló en la sala de conferencias del Centro de Coordinación Policial Número Uno y estuvo presidida por el Inspector Jefe Maikel Troconis, Comisionado Municipal de esta gran misión, quien supervisó directamente el estado y funcionamiento de las herramientas de comunicación destinadas a la atención directa de las comunidades sanfranciscanas.\n\nEl encuentro contó con la participación activa de los 26 Jefes de Cuadrantes de Paz desplegados en la jurisdicción, pertenecientes al Cuerpo de Policía Nacional Bolivariana (CPNB), el Cuerpo de Policía del Estado Zulia (CPEZ) y Polisur. El balance de esta revisión técnica resultó altamente positivo, reafirmando el compromiso institucional de mantener canales de enlace eficientes que fortalezcan el patrullaje preventivo y consoliden la perfecta fusión popular, militar y policial en beneficio de la tranquilidad y el resguardo de todos los habitantes del municipio San Francisco.\n\nNota de Prensa",
+      "imageUrl": "/polisur/extras/nmxwnoofy9ym.jpg",
+      "imageUrls": [
+        "/polisur/extras/nmxwnoofy9ym.jpg",
+        "/polisur/extras/nmxwnp2qjoa7.jpg",
+        "/polisur/extras/nmxwnp3xtr7k.jpg",
+        "/polisur/extras/nmxwnp4yp3po.jpg",
+        "/polisur/extras/nmxwnp5zihb3.jpg"
+      ],
+      "publishedAt": "2026-12-21T02:22:06.670Z",
+      "published": false
+    },
     {
       "id": "noticia-mxwn962u-0",
       "title": "Polisur frustró intento de invasión a vivienda en Villa Lago Country Sur y capturan al presunto agresor",
@@ -768,36 +796,6 @@
         "/polisur/extras/nmuo7wl053yn.jpg"
       ],
       "publishedAt": "2026-09-29T18:43:00.000Z",
-      "published": true
-    },
-    {
-      "id": "noticia-mun27q15-0",
-      "title": "Polisur arresta a presunto implicado en hurto a vivienda en la urbanización La Coromoto",
-      "summary": "",
-      "body": "(San Francisco 28/09/2026). - Funcionarios del Instituto Autónomo Policía del Municipio San Francisco (Polisur) aprehendieron a un ciudadano señalado de perpetrar un hurto en una vivienda ubicada en la urbanización La Coromoto, parroquia San Francisco.\n\n​El procedimiento se llevó a cabo enmarcado en las directrices de seguridad ciudadana emanadas por el Director General de Polisur, Primer Comisario Lisimaco Alberto Quintanillo López, en coordinación con el Comandante de la ZODI número 11, General de División Okler Roberto Yustiz Castillo.\n\n​La actuación policial se activó de manera inmediata tras recibir la alerta por parte de los vecinos de la comunidad sobre un hurto en proceso, una comisión de patrullaje preventivo se trasladó hasta la calle 175 con avenida 43 de La Coromoto, logrando ubicar y detener al sospechoso, identificado como Moisés David Pérez Villasmil, de 32 años de edad.\n\n​Durante la inspección corporal, los funcionarios colectaron un panal condensador de aire acondicionado y material de cobre.\n​Cableado de uso exclusivo para telecomunicaciones perteneciente al Estado venezolano.\n​Un arma blanca (objeto punzo cortante de acero con empuñadura de madera y remaches metálicos, sin marca ni serial visible).\n​\n​Siguiendo los protocolos legales y de respeto a los derechos humanos, al detenido se le leyeron sus derechos constitucionales. Posteriormente, fue trasladado a un Centro de Diagnóstico Integral (CDI) para su evaluación médica, donde el galeno de guardia constató que se encontraba en condiciones clínicas estables.\n\n​El caso quedó a la orden de la Fiscal Cuadragésima Sexta del Ministerio Público del Estado Zulia, instancia que continuará con las actuaciones e investigaciones de rigor para determinar las responsabilidades penales correspondientes.\n\nNota de Prensa",
-      "imageUrl": "/polisur/extras/nmun2cd5w1o2.jpg",
-      "imageUrls": [
-        "/polisur/extras/nmun2cd5w1o2.jpg",
-        "/polisur/extras/nmun2ckimex8.jpg",
-        "/polisur/extras/nmun2clgurpc.jpg",
-        "/polisur/extras/nmun2cmexr74.jpg",
-        "/polisur/extras/nmun2cninyg1.jpg",
-        "/polisur/extras/nmun2cojybgj.jpg"
-      ],
-      "publishedAt": "2026-09-28T23:18:00.000Z",
-      "published": true
-    },
-    {
-      "id": "noticia-mun1oa6c-0",
-      "title": "Capturado hombre tras hurtar mercancía en Farmatodo de La Coromoto",
-      "summary": "",
-      "body": "(San Francisco, 26/09/2026). - Funcionarios policiales aprehendieron a un ciudadano presuntamente implicado en un delito de hurto, tras un procedimiento registrado en la urbanización La Coromoto del municipio San Francisco.\n\nLa detención se concretó en el marco de las políticas de seguridad ciudadana instruidas por el Director General, Primer Comisario Lisimaco Alberto Quintanillo López, en coordinación con el Comandante de la ZODI Zulia número 11, General de División Okler Roberto Yustiz Castillo.\n\nEl procedimiento\nEl caso se originó luego de que el subgerente del establecimiento Farmatodo introdujera la denuncia formal, motivada por la viralización de un material audiovisual en redes sociales donde se observa al sospechoso sustrayendo mercancía del local. Atendiendo a la alerta, una comisión policial desplegó labores de patrullaje preventivo en la calle 171 con avenida 40 de La Coromoto, logrando ubicar e identificar al ciudadano como Lewin José González Parra (48).\n\nEvidencias y procedimiento legal\nDurante la inspección corporal, las autoridades incautaron como evidencia productos de higiene personal que habían sido distraídos del local comercial. Posteriormente, se le leyeron sus derechos constitucionales y fue trasladado al Hospital Doctor Manuel Noriega Trigo, donde el médico de guardia certificó que se encontraba en condiciones clínicas estables.\n\nEl caso quedó a la orden de la Fiscal Cuadragésima Sexta del Ministerio Público del Estado Zulia, instancia que se encargará de continuar con las actuaciones legales correspondientes.\n\nNota de Prensa",
-      "imageUrl": "/polisur/extras/nmun1zlsd3m3.jpg",
-      "imageUrls": [
-        "/polisur/extras/nmun1zlsd3m3.jpg",
-        "/polisur/extras/nmun20np9e4c.jpg"
-      ],
-      "publishedAt": "2026-09-26T23:03:00.000Z",
       "published": true
     }
   ],
