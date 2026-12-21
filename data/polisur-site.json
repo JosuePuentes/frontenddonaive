@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:39:10.201Z",
+  "updatedAt": "2026-12-21T01:11:28.714Z",
   "contact": {
     "address": "Circunvalación Nro.1 Oficinas Plataforma Comunicacional General en Jefe Alamidien Moreno Acosta, Municipio San Francisco, estado Zulia",
     "phone": "0261-7659991 y 92",
@@ -29,6 +29,22 @@
     "panelWidth": "standard"
   },
   "news": [
+    {
+      "id": "noticia-mxwk0w0g-0",
+      "title": "Polisur lidera inspección ambiental de 14 colmenas en la vía a Perijá junto al MINEC y AZUAPI",
+      "summary": "",
+      "body": "(San Francisco, 15/12/2026).- Durante labores de patrullaje preventivo desplegadas en la Avenida 50, vía a Perijá, a la altura del kilómetro 8, funcionarios del Instituto Autónomo Policía del Municipio San Francisco (Polisur) llevaron a cabo un abordaje de inspección en las instalaciones del aserradero Mamá Thia C.A. El procedimiento se efectuó en articulación con el Ministerio del Poder Popular para el Ecosocialismo (MINEC), y contó con el acompañamiento de un apicultor certificado de la Asociación Zuliana de Apicultores (AZUAPI), con el propósito de verificar el funcionamiento de un criadero de abejas reportado en el lugar.\n\nTras realizar la evaluación técnica correspondiente en el establecimiento, la comisión constató la presencia de un total de 14 colmenas activas. Durante el procedimiento, las autoridades sostuvieron una entrevista con la ciudadana Duly Valera, encargada del referido aserradero, quien informó al equipo actuante que la empresa ya había iniciado las gestiones pertinentes para ejecutar el traslado progresivo de las colmenas hacia una zona no residencial, con el fin de resguardar la integridad de la comunidad y de los ejemplares.\n\nComo parte del seguimiento administrativo y preventivo, la encargada del establecimiento fue citada formalmente a comparecer ante el despacho correspondiente para recibir una jornada de concientización y orientación sobre las normativas vigentes en materia ambiental y manejo apícola. Estas acciones reafirman el compromiso de los organismos de seguridad y entes ambientales en la protección de la biodiversidad y la prevención de riesgos en zonas urbanas y comerciales de la entidad.\n\nNota de Prensa",
+      "imageUrl": "/polisur/extras/nmxwkw185cf9.jpg",
+      "imageUrls": [
+        "/polisur/extras/nmxwkw185cf9.jpg",
+        "/polisur/extras/nmxwkx1hozzj.jpg",
+        "/polisur/extras/nmxwkx2ps280.jpg",
+        "/polisur/extras/nmxwkx3przhb.jpg",
+        "/polisur/extras/nmxwkx4yc94f.jpg"
+      ],
+      "publishedAt": "2026-12-15T08:46:00.000Z",
+      "published": true
+    },
     {
       "id": "noticia-mxtfn3qn-0",
       "title": "Aprehendida mujer en Esomercasur por posesión de arma solicitada",
