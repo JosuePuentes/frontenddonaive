@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:11:33.194Z",
+  "updatedAt": "2026-12-21T02:19:11.469Z",
   "contact": {
     "address": "Circunvalación Nro.1 Oficinas Plataforma Comunicacional General en Jefe Alamidien Moreno Acosta, Municipio San Francisco, estado Zulia",
     "phone": "0261-7659991 y 92",
@@ -29,6 +29,18 @@
     "panelWidth": "standard"
   },
   "news": [
+    {
+      "id": "noticia-mxwn962u-0",
+      "title": "Polisur frustró intento de invasión a vivienda en Villa Lago Country Sur y capturan al presunto agresor",
+      "summary": "",
+      "body": "(San Francisco, 19/2026).- Una rápida intervención policial frustró el intento de ingreso forzoso a una residencia en la urbanización Villa Lago Country Sur, ubicada en la avenida 50 vía a Perijá, parroquia Domitila Flores. El procedimiento se activó luego de que el Centro de Operaciones Policiales emitiera una alerta de emergencia recibida por una comisión que realizaba labores de patrullaje preventivo. Al arribar al edificio 7 del mencionado conjunto residencial, los funcionarios se entrevistaron con el personal de seguridad privada de la villa, y con la habitante de la recidencia quienes confirmaron haber desalojado al intruso tras ser víctimas de su comportamiento violento, aportando de inmediato las características físicas del sospechoso.\n\nTras desplegar un cerco de búsqueda en las adyacencias del sector El Silencio, los efectivos avistaron a pocos metros a un individuo que coincidía con la descripción suministrada. Al percatarse de la presencia de la autoridad, el sujeto adoptó una actitud hostil, profiriendo insultos y amenazas contra la comisión policial mientras intentaba emprender la huida a pie. Gracias a la pronta reacción de los agentes, el ciudadano fue interceptado y restringido metros más adelante, procediendo a su aprehensión formal previa notificación de sus derechos y garantías constitucionales.\n\nComo parte del protocolo de actuación, se realizó el traslado de la ciudadana denunciante al Hospital Doctor Manuel Noriega Trigo y del detenido al Centro Clínico Ambulatorio Urbano II Sierra Maestra para sus respectivas valoraciones médicas.\n\nFinalmente, el detenido, identificado como Gianfranco Di Paolo Fernández, de 47 años de edad, fue ingresado en la Sala de Resguardo y Garantías del Aprehendido y puesto a la orden de la Fiscalía Tercera del Ministerio Público para continuar con las investigaciones correspondientes.\n\nNota de Prensa",
+      "imageUrl": "/polisur/extras/nmxwnd0vbj2v.jpg",
+      "imageUrls": [
+        "/polisur/extras/nmxwnd0vbj2v.jpg"
+      ],
+      "publishedAt": "2026-12-19T10:16:00.000Z",
+      "published": true
+    },
     {
       "id": "noticia-mxwmxlvq-0",
       "title": "Aprehendido ciudadano de 60 años por presunto hurto en comercio de Sierra Maestra",
@@ -786,23 +798,6 @@
         "/polisur/extras/nmun20np9e4c.jpg"
       ],
       "publishedAt": "2026-09-26T23:03:00.000Z",
-      "published": true
-    },
-    {
-      "id": "noticia-mun1fiam-0",
-      "title": "​Polisur contará con nueva frecuencia para radios y con página web",
-      "summary": "",
-      "body": "(​San Francisco, 25/09/2026) – En un acto trascendental para el fortalecimiento de la seguridad ciudadana en la región, el Instituto Autónomo Policía del Municipio San Francisco (Polisur) presentó su informe de gestión correspondiente a los primeros 100 días de la administración liderada por su Director General, el Primer Comisario Lisímaco Alberto Quintanillo López.\n\n​La presentación se llevó a cabo en la sede del Centro de Coordinación Policial (CCP), ubicada en la C1, y contó con la presencia magistral del alcalde del municipio, Héctor Soto; el presidente de la Cámara Municipal de San Francisco, Lerry Pérez, acompañado por parte de los concejales; diputados de la Asamblea Nacional; autoridades de seguridad de la región; el equipo directivo de Polisur y parte de su pie de lucha.\n\n​Innovación y conectividad\n\n​Como uno de los anuncios principales y primicia de la jornada, se dio a conocer que la institución contará próximamente con una nueva frecuencia exclusiva para radios y el lanzamiento oficial de una página web. Estas herramientas permitirán optimizar la operatividad táctica —impulsada por la dotación de 30 nuevos radios— y ofrecerán a los ciudadanos una vía directa de contacto e información institucional transparente.\n\n​La implementación de esta nueva frecuencia radial blindada representa un salto cualitativo en las comunicaciones de calle de los funcionarios, garantizando enlaces seguros, cobertura ininterrumpida y una capacidad de respuesta inmediata ante cualquier eventualidad o llamada de emergencia en los cuadrantes de paz del municipio. Este recurso tecnológico es clave para coordinar con mayor eficiencia los despliegues preventivos y las acciones tácticas ordenadas por los superiores.\n\n​Por su parte, la nueva plataforma digital y página web funcionará como un canal bidireccional moderno, donde los habitantes de San Francisco podrán reportar incidencias, consultar información oficial, conocer los servicios policiales disponibles y mantenerse al tanto de las labores preventivas. Con esta iniciativa, Polisur se adapta a los nuevos tiempos de la transformación digital, consolidando una gestión abierta, participativa y cercana a la comunidad.\n\nNota de Prensa",
-      "imageUrl": "/polisur/extras/nmun1lklkv11.jpg",
-      "imageUrls": [
-        "/polisur/extras/nmun1lklkv11.jpg",
-        "/polisur/extras/nmun1lmhvgsk.jpg",
-        "/polisur/extras/nmun1loh3yyr.jpg",
-        "/polisur/extras/nmun1lq0gfpf.jpg",
-        "/polisur/extras/nmun1lw3jk0b.jpg",
-        "/polisur/extras/nmun1vnx8ac1.jpg"
-      ],
-      "publishedAt": "2026-09-25T22:56:00.000Z",
       "published": true
     }
   ],
