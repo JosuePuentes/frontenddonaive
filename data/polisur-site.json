@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:04:39.683Z",
+  "updatedAt": "2026-12-27T16:30:02.140Z",
   "contact": {
     "address": "Circunvalación Nro.1 Oficinas Plataforma Comunicacional General en Jefe Alamidien Moreno Acosta, Municipio San Francisco, estado Zulia",
     "phone": "0261-7659991 y 92",
@@ -29,6 +29,20 @@
     "panelWidth": "standard"
   },
   "news": [
+    {
+      "id": "noticia-my61oi5j-0",
+      "title": "Polisur fortalece la respuesta ciudadana con auditoría tecnológica a los Cuadrantes de Paz",
+      "summary": "",
+      "body": "(San Francisco, 21/12/2026)-. Con el objetivo de optimizar los mecanismos de respuesta inmediata y garantizar la operatividad tecnológica en materia de seguridad ciudadana, el Instituto Autónomo Policía del Municipio San Francisco (Polisur), llevó a cabo una jornada de auditoría a los equipos telefónicos asignados a la Gran Misión Cuadrantes de Paz. La actividad se desarrolló en la sala de conferencias del Centro de Coordinación Policial Número Uno y estuvo presidida por el Inspector Jefe Maikel Troconis, Comisionado Municipal de esta gran misión, quien supervisó directamente el estado y funcionamiento de las herramientas de comunicación destinadas a la atención directa de las comunidades sanfranciscanas.\n\nEl encuentro contó con la participación activa de los 26 Jefes de Cuadrantes de Paz desplegados en la jurisdicción, pertenecientes al Cuerpo de Policía Nacional Bolivariana (CPNB), el Cuerpo de Policía del Estado Zulia (CPEZ) y Polisur. El balance de esta revisión técnica resultó altamente positivo, reafirmando el compromiso institucional de mantener canales de enlace eficientes que fortalezcan el patrullaje preventivo y consoliden la perfecta fusión popular, militar y policial en beneficio de la tranquilidad y el resguardo de todos los habitantes del municipio San Francisco.\n\nNota de Prensa",
+      "imageUrl": "/polisur/extras/nmy62cf1srjb.jpg",
+      "imageUrls": [
+        "/polisur/extras/nmy62cf1srjb.jpg",
+        "/polisur/extras/nmy62dcxgvh1.jpg",
+        "/polisur/extras/nmy62de8ubja.jpg"
+      ],
+      "publishedAt": "2026-12-21T08:10:00.000Z",
+      "published": true
+    },
     {
       "id": "noticia-mxwnpe44-0",
       "title": "Aprehenden a sujeto solicitado por la justicia en la parroquia Domitila Flores",
