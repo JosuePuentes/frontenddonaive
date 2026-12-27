@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:30:02.140Z",
+  "updatedAt": "2026-12-27T16:55:43.443Z",
   "contact": {
     "address": "Circunvalación Nro.1 Oficinas Plataforma Comunicacional General en Jefe Alamidien Moreno Acosta, Municipio San Francisco, estado Zulia",
     "phone": "0261-7659991 y 92",
@@ -29,6 +29,22 @@
     "panelWidth": "standard"
   },
   "news": [
+    {
+      "id": "noticia-my634w14-0",
+      "title": "Polisur suma 12 nuevos oficiales a sus filas para fortalecer la seguridad en San Francisco",
+      "summary": "",
+      "body": "(San Francisco, 22/12/2026).- Con el firme propósito de continuar fortaleciendo la seguridad ciudadana, el orden público y las labores de prevención del delito en la jurisdicción sureña, este martes 22 de diciembre se llevó a cabo el acto solemne de la Cohorte 19 \"Venezuela Renace II\", donde se graduaron doce (12) nuevos oficiales que se incorporan a las filas de la Policía del Municipio San Francisco (Polisur), egresados de la Universidad Nacional Experimental de la Seguridad (UNES).\n\n​La ceremonia se desarrolló en las instalaciones del Palacio de Eventos de Maracaibo con un presídium encabezado por el Coronel (GNB) Fretzer Eduardo Borges Yánez, Decano de la UNES, Centro de Formación Zulia, junto a representantes del ejecutivo municipal y la directiva de Polisur, además de contar con la presencia del Comisario Jefe Iván Valero (Subdirector de Polisur) y el Comisario Luis Sandoval, Director de la Academia. Familiares, allegados e invitados especiales también se dieron cita para acompañar a los graduandos en la culminación de esta importante etapa de formación profesional.\n\n​Durante el riguroso protocolo académico, los nuevos funcionarios policiales recibieron sus credenciales y prestaron el juramento de ley ante las autoridades presentes. En este acto de compromiso institucional, los egresados asumieron la responsabilidad de cumplir y hacer cumplir la Constitución y las leyes de la República, guiados estrictamente por los principios de respeto a los derechos humanos, ética profesional, transparencia y proximidad comunal que fundamentan el nuevo modelo policial venezolano.\n\n​Con la incorporación de este nuevo contingente de profesionales formados en el área de servicio policial, Polisur reafirma su compromiso de seguir optimizando su pie de fuerza y brindando una respuesta oportuna, humana y eficiente para garantizar la paz y el bienestar de todas las familias del municipio San Francisco.\n\nNota de Prensa",
+      "imageUrl": "/polisur/extras/nmy6373fso99.jpg",
+      "imageUrls": [
+        "/polisur/extras/nmy6373fso99.jpg",
+        "/polisur/extras/nmy6394r5v8p.jpg",
+        "/polisur/extras/nmy639hg2fxt.jpg",
+        "/polisur/extras/nmy639sbv94y.jpg",
+        "/polisur/extras/nmy63a282nfj.jpg"
+      ],
+      "publishedAt": "2026-12-22T08:51:00.000Z",
+      "published": true
+    },
     {
       "id": "noticia-my61oi5j-0",
       "title": "Polisur fortalece la respuesta ciudadana con auditoría tecnológica a los Cuadrantes de Paz",
@@ -778,21 +794,6 @@
         "/polisur/extras/nmuoixnfeon8.jpg"
       ],
       "publishedAt": "2026-09-30T19:43:18.658Z",
-      "published": true
-    },
-    {
-      "id": "noticia-muo89691-0",
-      "title": "Polisur y Bomberos de San Francisco controlan con éxito incendio residencial en el sector 24 de Julio",
-      "summary": "",
-      "body": "(San Francisco, 30/09/2026)-. Gracias a la pronta y articulada respuesta de los organismos de seguridad y prevención del municipio, funcionarios del Instituto Autónomo Policía del Municipio San Francisco (Polisur) y el Cuerpo de Bomberos controlaron de manera oportuna un incendio registrado en una vivienda del barrio 24 de Julio, parroquia Domitila Flores.\n\nEl hecho se reportó a través de la Central de Operaciones Policiales (COP), lo que activó de inmediato a las comisiones de patrullaje preventivo adscritas a la zona, bajo los lineamientos del Director General, Primer Comisario Lisimaco Alberto Quintanillo López.\n\nAl llegar a la escena, situada en la intersección de la calle 180 con avenida 49B, los funcionarios policiales aseguraron el perímetro y establecieron un enlace estratégico con el equipo de bomberos, al mando del Teniente Coronel Danilo Iniciarte, para facilitar las labores de contención.\n\nGracias a la rápida intervención de los efectivos, las llamas fueron extinguidas en su totalidad, lo que evitó la propagación del fuego a viviendas contiguas y garantizó que la situación no pasara a mayores. De acuerdo con las primeras evaluaciones técnicas, el siniestro se originó debido a una falla en el fluido eléctrico.\n\nCon esta actuación, los organismos de seguridad de San Francisco reafirman su capacidad de respuesta inmediata y su compromiso inquebrantable con la protección, la tranquilidad y el bienestar de los ciudadanos.\n\nNota de Prensa",
-      "imageUrl": "/polisur/extras/nmuo8oygp3wd.jpg",
-      "imageUrls": [
-        "/polisur/extras/nmuo8oygp3wd.jpg",
-        "/polisur/extras/nmuo8pdxbihr.jpg",
-        "/polisur/extras/nmuo8pf4jc1u.jpg",
-        "/polisur/extras/nmuo8ph7zvrz.jpg"
-      ],
-      "publishedAt": "2026-09-30T14:55:33.349Z",
       "published": true
     }
   ],
