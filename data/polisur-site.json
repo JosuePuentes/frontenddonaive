@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:39:32.981Z",
+  "updatedAt": "2026-12-28T17:48:28.509Z",
   "contact": {
     "address": "Circunvalación Nro.1 Oficinas Plataforma Comunicacional General en Jefe Alamidien Moreno Acosta, Municipio San Francisco, estado Zulia",
     "phone": "0261-7659991 y 92",
@@ -29,6 +29,21 @@
     "panelWidth": "standard"
   },
   "news": [
+    {
+      "id": "noticia-my7kipxs-0",
+      "title": "Polisur refuerza patrullaje preventivo y ordenamiento vial en el Bulevar Virgen de Coromoto",
+      "summary": "",
+      "body": "(San Francisco, 28/12/2026)-. Con el objetivo de garantizar el libre tránsito peatonal y vehicular, así como fomentar una cultura ciudadana de respeto a las normas de tránsito, funcionarios del Instituto Autónomo Policía del Municipio San Francisco (Polisur) mantienen desplegados permanentes operativos de patrullaje preventivo a lo largo de la calle 171, en el Bulevar Virgen de Coromoto.\n\n​Durante las jornadas de supervisión en esta arteria vial, los efectivos policiales realizan labores de orientación directa a los conductores sobre la importancia de respetar las zonas de estacionamiento permitido, las paradas establecidas y las señales de tránsito. Asimismo, se aplican las sanciones correspondientes contempladas en la Ley de Tránsito Terrestre a quienes incurran en infracciones como el estacionamiento indebido sobre aceras, zonas rígidas, entre otros.\n\n​El despliegue busca despejar las vías de alta concurrencia comercial y peatonal del municipio, previniendo congestionamientos y reduciendo el riesgo de accidentes viales. De igual manera, los funcionarios exhortan a transportistas y particulares a colaborar con el orden público y acatar las indicaciones de las autoridades para mantener espacios seguros y transitables para toda la comunidad sanfranciscana.\n\n​Con estas acciones, Polisur, bajo la dirección del Primer Comisario Lisímaco Alberto Quintanillo López, reafirma su compromiso con la seguridad ciudadana, la movilidad urbana y el cumplimiento estricto de las ordenanzas municipales y leyes vigentes en materia de tránsito.\n\nNota de Prensa",
+      "imageUrl": "/polisur/extras/nmy7klvm1dau.jpg",
+      "imageUrls": [
+        "/polisur/extras/nmy7klvm1dau.jpg",
+        "/polisur/extras/nmy7km9hlsph.jpg",
+        "/polisur/extras/nmy7kmaxc8kc.jpg",
+        "/polisur/extras/nmy7kmclyi7v.jpg"
+      ],
+      "publishedAt": "2026-12-28T17:45:38.511Z",
+      "published": false
+    },
     {
       "id": "noticia-my64ump1-0",
       "title": "Cuadrantes de Paz de Polisur mantienen despliegue preventivo y cercanía ciudadana las 24 horas",
@@ -787,21 +802,6 @@
         "/polisur/extras/nmux250voyid.jpg"
       ],
       "publishedAt": "2026-10-06T19:13:31.941Z",
-      "published": true
-    },
-    {
-      "id": "noticia-mux1yory-0",
-      "title": "Polisur continúa desplegado para la atención y vigilancia a las familias afectadas por los fuertes vientos del 4-OCT",
-      "summary": "",
-      "body": "(San Francisco, 05/10/2026)-. Oficiales del Instituto Autónomo Policía del Municipio San Francisco, realizan diariamente despliegues integrales en diversos sectores de la comunidad desde el pasado 4 de octubre, dicha acción se lleva a cabo para inspeccionar, focalizar y atender los daños ocasionados por las fuertes precipitaciones y vientos registrados.\n\nDurante cada jornada, las comisiones visitan las comunidades, con especial énfasis en la avenida 25B con calle 4 (sector Corazón de Jesús) y en la avenida 25 con calle 15, donde evaluaron las viviendas más afectadas, las cuales sufrieron importantes desprendimientos en sus techos y daños en las infraestructuras.\n\nAnte estas afectaciones materiales, los funcionarios actúan tes levantaron los informes de focalización correspondientes para dar un seguimiento oportuno. El objetivo principal es entrelazar los casos de las familias afectadas con los órganos competentes locales, las comunas, directivos y voceros, gestionando de manera articulada las respuestas necesarias para lograr el pronto resarcimiento de los daños estructurales sufridos en sus hogares.\n\nA su vez, Polisur reforzó las labores de seguridad ciudadana mediante patrullajes preventivos, con el fin de disuadir cualquier modalidad delictiva y fomentar la participación activa de la comunidad y transeúntes, citandolos a ser garantes de la seguridad ciudadana, mediante el aviso temprano de situaciones sospechosas que puedan poner en riesgo la tranquilidad.\n\nAnte estas circunstancias, el Primer Comisario Lisímaco Alberto Quintanillo López, Director General de Polisur, reafirma su compromiso inquebrantable con la ciudadanía, informando que los funcionarios se encuentran plenamente desplegados en las calles brindando vigilancia, acompañamiento y protección permanente a las familias afectadas.\n\nExhortamos a la comunidad a mantener la calma y a confiar en el trabajo articulado de los órganos de seguridad y poder popular, recordando que estamos trabajando unidos para garantizar el bienestar y la recuperación de cada hogar.\n\nNota de Prensa",
-      "imageUrl": "/polisur/extras/nmux217kky3o.jpg",
-      "imageUrls": [
-        "/polisur/extras/nmux217kky3o.jpg",
-        "/polisur/extras/nmux21gihwzo.jpg",
-        "/polisur/extras/nmux21i3wg6b.jpg",
-        "/polisur/extras/nmux21j789vv.jpg"
-      ],
-      "publishedAt": "2026-10-05T23:09:00.000Z",
       "published": true
     }
   ],
