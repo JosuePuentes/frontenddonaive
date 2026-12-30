@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:56:47.273Z",
+  "updatedAt": "2026-12-30T16:07:12.054Z",
   "contact": {
     "address": "Circunvalación Nro.1 Oficinas Plataforma Comunicacional General en Jefe Alamidien Moreno Acosta, Municipio San Francisco, estado Zulia",
     "phone": "0261-7659991 y 92",
@@ -29,6 +29,20 @@
     "panelWidth": "standard"
   },
   "news": [
+    {
+      "id": "noticia-myabq1yv-0",
+      "title": "Polisur captura a un sujeto por hurto residencial en Milagro Sur",
+      "summary": "",
+      "body": "(San Francisco, 29/12/2026)-. Funcionarios adscritos a la División de Patrullaje Especial Canino (K9) del Instituto Autónomo Policía del Municipio San Francisco (Polisur) lograron la aprehensión de un ciudadano que corresponde al nombre de Antony José López Prieto, de veinte (20) años de edad, señalado como presunto responsable de un robo perpetrado en una residencia de la jurisdicción.\n\n​El procedimiento se originó luego de que la víctima acudiera ante las autoridades de este cuerpo policial para interponer la denuncia formal tras el hurto de Una bombona (o cilindro) de gas refrigerante de color verde y una unidad de aire acondicionado de ventana (sin su rejilla exterior).\n\nDe manera inmediata, se activaron los protocolos de búsqueda, inteligencia e investigación de campo para dar con el paradero del implicado. ​Tras varias horas de rastreo ininterrumpido y labores de patrullaje estratégico en la zona, la comisión policial logró ubicar y capturar al sospechoso en el sector barrio Milagro Sur.\n\n​El detenido fue trasladado al Centro de Diagnóstico Integral (CDI) Américo Negrete, ubicado en la calle 161 de la Urbanización San Francisco y posteriormente al Centro Preventivo de Resguardo y Garantías del Aprehendido (Calabozos) para el proceso correspondiente y quedó a la orden del Ministerio Público para continuar con las actuaciones legales de rigor.\n\nCon estas acciones, Polisur reafirma su compromiso de brindar respuesta oportuna a las denuncias ciudadanas y garantizar la seguridad en el municipio San Francisco.\n\nNota de Pensa",
+      "imageUrl": "/polisur/extras/nmyabt2yi2r3.jpg",
+      "imageUrls": [
+        "/polisur/extras/nmyabt2yi2r3.jpg",
+        "/polisur/extras/nmyabtjzv45z.jpg",
+        "/polisur/extras/nmyabtlaphbm.jpg"
+      ],
+      "publishedAt": "2026-12-29T08:02:00.000Z",
+      "published": true
+    },
     {
       "id": "noticia-my7kipxs-0",
       "title": "Polisur refuerza patrullaje preventivo y ordenamiento vial en el Bulevar Virgen de Coromoto",
@@ -789,19 +803,6 @@
         "/polisur/extras/nmux35puy3z6.jpg"
       ],
       "publishedAt": "2026-10-06T19:41:16.412Z",
-      "published": true
-    },
-    {
-      "id": "noticia-mux241lx-0",
-      "title": "Polisur aprehendió a hombre acusado por su pareja de violencia de género, amenazas de muerte y tortura",
-      "summary": "",
-      "body": "(​San Francisco, 06/10/2026) -. Funcionarios de la Unidad de Patrullaje Especial Canino del Instituto Autónomo Policía del Municipio San Francisco (Polisur) detuvieron a un ciudadano señalado por los delitos de agresión física reiterada, amenazas de muerte y tortura en contra de su pareja.\n\n​El procedimiento que se llevó a cabo la noche del pasado 5 de octubre de 2026, por los efectivos adscritos al Cuadrante de Paz C-199, está enmarcado en las directrices del Director General de Polisur, Primer Comisario Lisimaco Quintanillo, en concordancia con los lineamientos del Comandante de la ZODI Zulia número 11, General de División Okler Roberto Yustiz Castillo.\n\n​Detalles del procedimiento\n\nDe acuerdo con el reporte oficial, la víctima se presentó en la estación policial para denunciar que era víctima de agresiones físicas constantes por parte de su pareja,\nYeremil Gregorio Hurtado Esteves (24 años), quien además la mantenía bajo amenazas de muerte y la coaccionaba con torturas si no colaboraba con sus exigencias.\n\n​Ante la gravedad de la denuncia, una comisión policial se trasladó hasta la Av. 41 con calle 35D del sector Colina Bolivariana, parroquia San Francisco, dirección aportada por la afectada, donde al llegar, los funcionarios avistaron a un sujeto con las características descritas, quien intentó huir al notar la presencia de los funcionarios.\n\n​De inmediato se activaron los protocolos de apoyo táctico radial, logrando acordonar la zona y restringir al ciudadano mediante la aplicación de los niveles progresivos y diferenciados del uso de la fuerza policial.\n\n​Verificación médica y ministerial\n\n​Tras su aprehensión, al ciudadano se le leyeron sus derechos constitucionales y fue trasladado al Hospital Doctor Manuel Noriega Trigo. Allí fue evaluado constatando que presentaba condiciones clínicas regulares y sin evidencia de hematomas.\n​Posteriormente, el detenido fue ingresado en el Centro Preventivo de Resguardo y Garantías del Aprehendido.\n\nEl caso fue notificado a la Fiscalía Segunda del Ministerio Público del Estado Zulia, ente que continuará con las diligencias legales correspondientes.\n\nNota de Prensa",
-      "imageUrl": "/polisur/extras/nmux24v61ukw.jpg",
-      "imageUrls": [
-        "/polisur/extras/nmux24v61ukw.jpg",
-        "/polisur/extras/nmux250voyid.jpg"
-      ],
-      "publishedAt": "2026-10-06T19:13:31.941Z",
       "published": true
     }
   ],
