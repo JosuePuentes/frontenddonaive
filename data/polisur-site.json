@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:26:41.667Z",
+  "updatedAt": "2026-12-30T16:30:58.421Z",
   "contact": {
     "address": "Circunvalación Nro.1 Oficinas Plataforma Comunicacional General en Jefe Alamidien Moreno Acosta, Municipio San Francisco, estado Zulia",
     "phone": "0261-7659991 y 92",
@@ -29,6 +29,22 @@
     "panelWidth": "standard"
   },
   "news": [
+    {
+      "id": "noticia-myacmtoe-0",
+      "title": "Directiva de Polisur realizó última reunión operativa del 2026",
+      "summary": "",
+      "body": "(San Francisco, 30/12/2026)-. Para garantizar el orden público y la tranquilidad de la ciudadanía durante el cierre del año, en la sede del Centro de Operaciones Policiales del Instituto Autónomo Policía del Municipio San Francisco, la directiva de la institución llevó a cabo la última reunión de trabajo orientada en las instrucciones emanadas por la Zona Operativa de Defensa Integral N°11 Zulia (ZODI N°11).\n\nDurante la jornada, el director general de Polisur, Primer Comisario Lisímaco Alberto Quintanillo López, definió los lineamientos estratégicos para las festividades de fin de año. En el marco del plan nacional Navidades Felices 2026, se hizo especial énfasis en el fortalecimiento de los dispositivos de seguridad y el resguardo ciudadano en las distintas vías del municipio.\n\n​Asimismo, se presentaron los avances del nuevo sistema tecnológico de la institución, el cual permitirá optimizar los procesos internos y reducir los tiempos de respuesta ante cualquier caso.\n\n​A través de estas acciones y la coordinación interinstitucional permanente, Polisur reafirma su compromiso de reforzar la atención preventiva y oportuna, asegurando que las familias sanfranciscanas disfruten de un cierre de año y un inicio de 2027 en paz y tranquilidad.\n\nNota de Prensa",
+      "imageUrl": "/polisur/extras/nmyacousqvzv.jpg",
+      "imageUrls": [
+        "/polisur/extras/nmyacousqvzv.jpg",
+        "/polisur/extras/nmyacpzl056e.jpg",
+        "/polisur/extras/nmyacq11k1q5.jpg",
+        "/polisur/extras/nmyacq22glab.jpg",
+        "/polisur/extras/nmyacq37dx1l.jpg"
+      ],
+      "publishedAt": "2026-12-30T16:28:11.581Z",
+      "published": true
+    },
     {
       "id": "noticia-myac7x3k-0",
       "title": "Polisur fortalece articulación operativa en reunión estratégica de los Cuadrantes de Paz del Eje Metropolitano y la Costa Oriental del Lago",
@@ -788,19 +804,6 @@
         "/polisur/extras/nmv729neatrh.jpg"
       ],
       "publishedAt": "2026-10-10T23:13:00.000Z",
-      "published": true
-    },
-    {
-      "id": "noticia-mv71x524-0",
-      "title": "Polisur detiene un sujeto por robo a propiedad en la urbanización El Soler",
-      "summary": "",
-      "body": "(San Francisco, 08/10/2026)-. En un despliegue operativo que tuvo lugar en la parroquia José Domingo Rus, específicamente en la Comuna Socialista Ciudad del Rey, ubicada en la calle 200 de la urbanización El Soler, tras una alerta del Centro de Operaciones Policiales sobre una situación irregular en la zona, fue aprehendido un ciudadano tras ser retenido por la comunidad y confesar la sustracción de bienes en un inmueble que se encontraba solo.\n\nTras la alerta policial que indicaba que varias personas mantenían retenido a un sujeto, una comisión se trasladó hasta el sitio indicado, donde los efectivos visualizaron a una multitud congregada quines manifestaba que el individuo retenido había entrado sin autorización en una vivienda que se encontraba sola para cometer el hecho delictivo. Tras señalar directamente al presunto autor, los funcionarios se entrevistaron con él, admitiendo su participación en los hechos. De inmediato se procedió a su aprehensión, garantizándole sus derechos constitucionales y trasladándolo al Centro de Diagnóstico Integral Los Cortijos para su valoración médica.\n\nEl detenido quedó identificado como Ender Rincón Bravo Granados, de 34 años de edad, quien fue ingresado en el Centro Preventivo de Resguardo y Garantías del Aprehendido. En el sitio del suceso se colectó como evidencia un aire acondicionado tipo Split de 12.000 BTU, marca Magic Queen, remitido bajo cadena de custodia a la Sala de Evidencias. El caso fue notificado a la Fiscal Cuadragésimo Sexto del Ministerio Público.\n\nNota de Prensa",
-      "imageUrl": "/polisur/extras/nmv71zejdv5c.jpg",
-      "imageUrls": [
-        "/polisur/extras/nmv71zejdv5c.jpg",
-        "/polisur/extras/nmv71zpbu10a.jpg"
-      ],
-      "publishedAt": "2026-10-08T23:05:00.000Z",
       "published": true
     }
   ],
